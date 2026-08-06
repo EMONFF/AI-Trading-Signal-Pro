@@ -1,1 +1,1 @@
-# AI-Trading-Signal-Pro
+Quotex Ai Lite 
